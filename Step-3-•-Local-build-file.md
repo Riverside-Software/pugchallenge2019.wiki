@@ -33,3 +33,12 @@ Include this content:
 
 </project>
 ```
+
+* Add a new target called `dist` which creates a deliverable for the application. The requirements are:
+  * Artifact should be target/DataDigger.zip
+  * ZIP format
+  * Include all rcode from target/build
+  * Include all wrx, bat, ini and txt files
+  * Include all images from the `image` directory
+
+  * 
