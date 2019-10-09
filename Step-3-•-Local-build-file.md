@@ -34,6 +34,8 @@ Include this content:
 </project>
 ```
 
+* Execute the Ant build in your local workspace, and verify that the build is succesful. RCode has to be present in target/build
+
 * Add a new target called `dist` which creates a deliverable for the application. The requirements are:
   * Artifact should be target/DataDigger.zip
   * ZIP format
@@ -41,4 +43,4 @@ Include this content:
   * Include all wrx, bat, ini and txt files
   * Include all images from the `image` directory
 
-  * 
+* Execute this new target, and verify that the ZIP file is generated
