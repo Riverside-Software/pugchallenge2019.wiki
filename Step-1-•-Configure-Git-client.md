@@ -1,4 +1,4 @@
-* Double-click on the Cmder icon
+* Click on the Cmder icon
 
 ![](https://dl.rssw.eu/Step01Img01.png)
 
