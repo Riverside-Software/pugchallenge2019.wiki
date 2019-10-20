@@ -23,4 +23,7 @@
 
 ![](https://dl.rssw.eu/Step02Img06.png)
 
-The local repository is now available in `C:\Git\pugchallenge2019`.
+* The local repository is now available in `C:\Git\pugchallenge2019`
+
+![](https://dl.rssw.eu/Step02Img07.png)
+
