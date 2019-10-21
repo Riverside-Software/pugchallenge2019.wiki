@@ -8,4 +8,4 @@
 * [[Step 6]] GitHub -> Jenkins hooks
 * [[Step 7]] Configure Jenkins job
 * [[Step 8]] Promote local changes
-
+* [[Step 9]] Create multiple branches
