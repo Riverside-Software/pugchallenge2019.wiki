@@ -1,4 +1,4 @@
-## New Branches
+## First Feature Branch
 
 * Create a new feature branch (i.e. branch dedicated to a new feature) with `git checkout -b feature1`
 
