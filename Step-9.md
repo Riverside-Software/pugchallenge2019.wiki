@@ -29,3 +29,5 @@
 * Again, as soon as you push changes to the remote repository, the branch is detected in Jenkins, and automatically built:
 
 ![](https://dl.rssw.eu/Step09Img07.png)
+
+* Download the artifact, and verify that the About box is updated
