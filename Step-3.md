@@ -1,10 +1,16 @@
-* Create a new file build.xml in the root directory of the application.
+## Local build
 
-Include this content:
+
+* Create a new file build.xml in the root directory of the application:
+
+![](https://dl.rssw.eu/Step03Img01.png)
+
+* Copy / paste this content
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 
-<!-- How to execute : ant -lib %DLC%\pct\dist\PCT.jar -DDLC=%DLC% clean build -->
+<!-- How to execute : %DLC%\ant\bin\ant -lib %DLC%\pct\PCT.jar -DDLC=%DLC% clean build -->
 <project name="DataDigger" >
   <taskdef resource="PCT.properties" />
 
@@ -36,11 +42,18 @@ Include this content:
 
 * Execute the Ant build in your local workspace, and verify that the build is succesful. RCode has to be present in target/build
 
-* Add a new target called `dist` which creates a deliverable for the application. The requirements are:
-  * Artifact should be target/DataDigger.zip
+![](https://dl.rssw.eu/Step03Img02.png)
+
+* Based on the  [documentation of the Zip task](https://ant.apache.org/manual/Tasks/zip.html), add a new target called `dist` which creates a deliverable for the application. The requirements are:
+  * Artifact should be `target/DataDigger.zip`
   * ZIP format
-  * Include all rcode from target/build
+  * Include all rcode from `target/build`
   * Include all wrx, bat, ini and txt files
   * Include all images from the `image` directory
 
-* Execute this new target, and verify that the ZIP file is generated
+* Execute this new target, and verify that the ZIP file is generated:
+
+![](https://dl.rssw.eu/Step03Img03.png)
+
+* If stuck, solution is available here
+
