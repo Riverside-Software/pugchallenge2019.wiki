@@ -11,3 +11,13 @@
 * You should then be able to see your commit in your own fork:
 
 ![](https://dl.rssw.eu/Step06Img02.png)
+
+* As Web Hooks were configured in GitHub, a signal is automatically sent to Jenkins when a new branch is available. This automatically triggers a build on Jenkins:
+
+![](https://dl.rssw.eu/Step06Img03.png)
+
+* After a minute, the build should be completed, and the build artifact (i.e. the outcome of the build) is available for download:
+
+![](https://dl.rssw.eu/Step06Img03.png)
+
+
