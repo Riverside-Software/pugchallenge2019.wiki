@@ -1,3 +1,5 @@
+## Configure Git Client
+
 * Click on the Cmder icon
 
 ![](https://dl.rssw.eu/Step01Img01.png)
