@@ -18,6 +18,6 @@
 
 * After a minute, the build should be completed, and the build artifact (i.e. the outcome of the build) is available for download:
 
-![](https://dl.rssw.eu/Step06Img03.png)
+![](https://dl.rssw.eu/Step06Img04.png)
 
 
