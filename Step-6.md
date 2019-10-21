@@ -8,3 +8,6 @@
 
 * Then push the changes to the central repository with `git push`
 
+* You should then be able to see your commit in your own fork:
+
+![](https://dl.rssw.eu/Step06Img02.png)
