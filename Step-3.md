@@ -55,3 +55,5 @@
 [[img/Step03Img03.png]]
 
 * If stuck, solution is available [here](https://gist.github.com/gquerret/7e37f3be903dbe05c6038e6e302bf003)
+
+🚀🚀🚀 Jump to [Step 4](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-4) !!! 🚀🚀🚀
