@@ -11,4 +11,4 @@
 
 [[img/Step01Img02.png]]
 
-🚀🚀🚀 Jump to [[Step-2]](Step 2) !!! 🚀🚀🚀
+🚀🚀🚀 Jump to [Step 2](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-2) !!! 🚀🚀🚀
