@@ -8,7 +8,7 @@ Webhooks allow you to build or set up integrations which subscribe to certain ev
 
 * Then click on "Add webhook":
 
-[[img/Step75Img01.png]]
+[[img/Step07Img01.png]]
 
 * Use `https://emeapugchallenge.rssw.eu/github-webhook/` as Payload URL, and save.
 
