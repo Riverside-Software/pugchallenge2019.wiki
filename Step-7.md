@@ -4,7 +4,7 @@
 
 [[img/Step08Img01.png]]
 
-* Name it with your team number, and with type "Multibranch Pipeline"
+* Name it with your attendee number, and with type "Multibranch Pipeline"
 
 [[img/Step08Img02.png]]
 

@@ -20,4 +20,10 @@
 
 [[img/Step06Img04.png]]
 
+* Download the artifact, unzip it, and execute `startDataDigger.bat` ; the main window will appear after the initialization period:
+
+[[img/Step06Img05.png]]
+
+The build artifact is only rcode and required files (images, configuration files, and so on). No source code is included in this package.
+
 🚀🚀🚀 Jump to [Step 9](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-9) !!! 🚀🚀🚀
