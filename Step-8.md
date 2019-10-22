@@ -2,7 +2,7 @@
 
 * Back in the first Cmder tab, execute `git status` to see the pending changes:
 
-![](https://dl.rssw.eu/Step06Img01.png)
+[[img/Step06Img01.png]]
 
 * Two files have to be committed, you can do that with `git add build.xml Jenkinsfile && git commit -m "Build"`
 
@@ -10,14 +10,14 @@
 
 * You should then be able to see your commit in your own fork:
 
-![](https://dl.rssw.eu/Step06Img02.png)
+[[img/Step06Img02.png]]
 
 * As Web Hooks were configured in GitHub, a signal is automatically sent to Jenkins when a new branch is available. This automatically triggers a build on Jenkins:
 
-![](https://dl.rssw.eu/Step06Img03.png)
+[[img/Step06Img03.png]]
 
 * After a minute, the build should be completed, and the build artifact (i.e. the outcome of the build) is available for download:
 
-![](https://dl.rssw.eu/Step06Img04.png)
+[[img/Step06Img04.png]]
 
-
+🚀🚀🚀 Jump to [Step 9](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-9) !!! 🚀🚀🚀
