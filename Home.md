@@ -9,3 +9,4 @@
 * [[Step 7]] Configure Jenkins job
 * [[Step 8]] Promote local changes
 * [[Step 9]] First feature branch
+* [[Step 10]] Pull request
