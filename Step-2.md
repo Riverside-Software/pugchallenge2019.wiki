@@ -1,3 +1,5 @@
+##  Fork and clone repository
+
 * Use Chrome to go to [the project page on GitHub](https://github.com/Riverside-Software/pugchallenge2019). A shortcut is available on the desktop:
 
 [[img/Step02Img00.png]]

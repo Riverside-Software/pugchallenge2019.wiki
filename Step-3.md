@@ -1,11 +1,10 @@
 ## Local build
 
-
 * Create a new file build.xml in the root directory of the application:
 
-![](https://dl.rssw.eu/Step03Img01.png)
+[[img/Step03Img01.png]]
 
-* Copy / paste this content
+* Copy and paste this content:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -42,7 +41,7 @@
 
 * Execute the Ant build in your local workspace, and verify that the build is succesful. RCode has to be present in target/build
 
-![](https://dl.rssw.eu/Step03Img02.png)
+[[img/Step03Img02.png]]
 
 * Based on the  [documentation of the Zip task](https://ant.apache.org/manual/Tasks/zip.html), add a new target called `dist` which creates a deliverable for the application. The requirements are:
   * Artifact should be `target/DataDigger.zip`
@@ -53,7 +52,6 @@
 
 * Execute this new target, and verify that the ZIP file is generated:
 
-![](https://dl.rssw.eu/Step03Img03.png)
+[[img/Step03Img03.png]]
 
-* If stuck, solution is available here
-
+* If stuck, solution is available [here](https://gist.github.com/gquerret/7e37f3be903dbe05c6038e6e302bf003)
