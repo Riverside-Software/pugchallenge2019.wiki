@@ -1,4 +1,4 @@
-## Pull requests
+## Pull requests (part 1)
 
 Git is a distributed repository, and this means that it's possible to synchronize your local repository with multiple remote repositories. In order to do some code review, you will work in pairs, one person being the developer and the other being the code reviewer. Just talk to your colleague to assign the roles.
 
@@ -54,3 +54,4 @@ We now want to modify the procedure 'getFields' in the DataDigger library to inc
 
 * Build will be automatically triggered by Jenkins
 
+🚀🚀🚀 Jump to [Step 11](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-11) !!! 🚀🚀🚀
