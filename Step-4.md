@@ -8,7 +8,7 @@ Your virtual machine will be connected to the master server, and act as an agent
 
 [[img/Step04Img01.png]]
 
-* Your username is `pugchallengeXX` where XX is your team number (from 01 to 24). Password is identical to the usename.
+* Your username is `pugchallenge`, password `pugchallenge`
 
 * 24 agents are pre-configured on the master server. Click on the agent name matching your attendee number:
 
