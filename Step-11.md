@@ -35,3 +35,5 @@ Your job as a code reviewer is to verify that code does what it is expected to d
 * Push two separate commits to the central repository, and wait for Jenkins to trigger the build
   * First commit with invalid code (which doesn't compile) : this has to trigger a build failure in Jenkins
   * Second commit with a quality issue (such as a dot comment) : this has to trigger a quality gate failure in Jenkins
+
+🚀🚀🚀 Jump to [Step 12](https://github.com/Riverside-Software/pugchallenge2019/wiki/Step-12) !!! 🚀🚀🚀
