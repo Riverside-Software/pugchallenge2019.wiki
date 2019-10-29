@@ -1,3 +1,4 @@
+* [[Attendees]] Attendees ID
 * [[Step 1]] Configure Git Client
 * [[Step 2]] Fork and clone repository
 * [[Step 3]] Local build file
