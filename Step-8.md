@@ -1,5 +1,9 @@
 ## Promote local changes
 
+*** Workshop hotfix
+
+Go to Control Panel > User Accounts > Credential Manager > Windows Credentials. You will see 'gquerret' credentials in the list (e.g. git:https://). Delete this password.
+
 * Back in the first Cmder tab, execute `git status` to see the pending changes:
 
 [[img/Step06Img01.png]]
